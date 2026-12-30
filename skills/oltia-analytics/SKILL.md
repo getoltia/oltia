@@ -148,4 +148,4 @@ Every live site has its own numbers without a cookie or a banner: unique visitor
 
 The account's owners and admins get the week by e-mail on Mondays and a notice when something is out of the ordinary; `oltia traffic-email off` stops it for a site.
 
-"People" means likely people: a robot posing as a browser can pass. When the countries look odd for the business (Singapore or the Netherlands for a shop in Brazil), read `providers` in `oltia audience`: a hosting company there is a robot. Tell the customer.
+"People" means likely people: a robot posing as a browser can pass. When the countries look odd for the business (Singapore or the Netherlands for a shop in Brazil), read `providers` in `oltia audience`: a hosting company there is a robot. Show it to the customer and, with their yes, leave it out with `oltia analytics ignore AS47583`. Suggest `oltia analytics ignore me` once, run on the customer's own machine, so their visits do not count (not from a cloud sandbox: `me` would be the sandbox). It holds from then on; what was counted stays.
