@@ -1,0 +1,13 @@
+{
+  "name": "getoltia",
+  "description": "Oltia skills for Claude Code",
+  "owner": { "name": "Oltia", "url": "https://getoltia.com" },
+  "plugins": [
+    {
+      "name": "oltia",
+      "source": "./",
+      "description": "Skills to build, publish and measure websites on Oltia with your own AI agent.",
+      "homepage": "https://getoltia.com"
+    }
+  ]
+}

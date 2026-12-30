@@ -1,0 +1,9 @@
+{
+  "name": "oltia",
+  "description": "Skills to build, publish and measure websites on Oltia with your own AI agent: sales and lead pages, blog, forms, SEO, domains, funnels, campaigns and A/B tests.",
+  "version": "1.0.0",
+  "author": { "name": "Oltia", "url": "https://getoltia.com" },
+  "homepage": "https://getoltia.com",
+  "repository": "https://github.com/getoltia/oltia",
+  "license": "MIT AND Apache-2.0"
+}
